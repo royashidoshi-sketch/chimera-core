@@ -1,0 +1,2 @@
+# chimera-core
+Roleplay extremo.
